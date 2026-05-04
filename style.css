@@ -1,0 +1,94 @@
+:root {
+  --bg: #0d1b2a;
+  --board: #1b263b;
+  --snake: #e0e1dd;
+  --food: #ff7b00;
+  --text: #e0e1dd;
+  --accent: #3f72af;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #16213e 0%, #0d1b2a 100%);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.container {
+  width: min(96vw, 440px);
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  background: rgba(11, 27, 44, 0.9);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+
+.board-wrapper {
+  display: grid;
+  place-items: center;
+  background: var(--board);
+  padding: 12px;
+  border-radius: 18px;
+}
+
+canvas {
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background: #0b1220;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.hint {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-top: 16px;
+}
